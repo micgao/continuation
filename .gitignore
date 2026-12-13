@@ -1,0 +1,8 @@
+# Planning phase: explicitly admit new source files. Never put data here,
+# even ignored data; Nix can copy a source tree into the shared store.
+/*
+!/.gitignore
+!/AGENTS.md
+!/HANDOFF.md
+!/flake.nix
+!/flake.lock
